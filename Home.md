@@ -10,3 +10,21 @@ eSaludCare es una plataforma diseñada para automatizar la gestión de citas mé
 
 🟡 En desarrollo
 Modelo de desarrollo: Incremental con versiones subidas a GitHub
+
+##🔗 Enlaces Rápidos
+
+Instalación
+
+Uso
+
+Arquitectura
+
+API
+
+Contribución
+
+Pruebas
+
+Changelog
+
+Licencia
